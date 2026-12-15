@@ -1,5 +1,8 @@
 # Changes
 
+## 0.6.0-t1 (TESTER EDITION, DRAFT)
+0.6.0 plus a `tester/` folder: consent, three check-ins (first win, day 3, day 7), measured from the log and the owner, and a report format that fits the Collective intake. Rule 20. For invited testers only.
+
 ## 0.6.0 (DRAFT, not released)
 From our Muse UI baseline (2026-12-15), the Goals-tab test (S12), the scope-rule tests (S13, S13b) and the owner's steer:
 - New `agents/NATIVE-SURFACES.md`: your folder is the record. The app's own lists are views. With your yes the assistant copies new entries into the folder, and never changes the app.
