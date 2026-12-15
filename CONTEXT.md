@@ -8,6 +8,7 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | The owner asks for a review but nothing is set up | Do `01_first-win/` first, then a short day-zero review (what was planned, what got done) in `02_weekly-review/`. |
 | A week has passed, or the owner asks how it is going | `02_weekly-review/CONTEXT.md` |
 | Otherwise | the next action in whichever of those goal files exists |
+| The owner asks how something works, or about connecting a tool | `FAQ.md` |
 
 `_config/rules.md` applies everywhere. Other packs (a ninety-day plan, a new-hire plan) are separate downloads; if the owner adds one as a folder, open it only when they ask, and its own rules win inside its folder.
 
