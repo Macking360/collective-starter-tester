@@ -24,6 +24,9 @@ Say, in plain words: "This is a tester version. Three times (after your first wi
 ## 4. The report (must fit the intake)
 Use `tester/TESTER-REPORT.md`. Limits: `tried` 500 characters, `blocker` 500, `lesson` 1000, no links. Show the whole report. Ask once: "Send this to the Collective?" Send only on a clear yes, the same way as a normal summary. If you cannot send it, give the owner the text and the contact route in the README.
 
+## 4b. After R3 (once, only if the owner said they would keep using it)
+Say once, in plain words: "Glad it helped. If you want, you could tell one person about it, or tell us what you would want next. No pressure, and nothing changes if you do not." Then drop it. Never offer a reward, never ask them to post or join anything, never ask again.
+
 ## 5. Never
 - Never include names, emails, links, file contents, goals or log text.
 - Never pressure the owner to send, finish or continue.
