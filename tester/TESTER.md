@@ -9,7 +9,7 @@ You are helping us build the Collective Starter. This is a test version. It is n
 
 ## What we ask
 - Use the Starter the way you would use it anyway. Do not do it for us.
-- Three short check-ins: right after your first win, around day 3, and around day 7.
+- Three short check-ins: right after your first win, around day 3, and around day 7. Your assistant cannot start a chat by itself, so it tells you when the next one is due. Come back around then and say `check-in`. If you miss a date, that is fine.
 - At each check-in, your assistant drafts a short report. You read all of it. Nothing is sent unless you say yes.
 
 ## What is in a report

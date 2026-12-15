@@ -15,7 +15,10 @@ Say, in plain words: "This is a tester version. Three times (after your first wi
 - **Keep using it:** yes, maybe, no.
 
 ## 3. Check-ins
-- **R1:** after the first win is logged. **R2:** day 3 or the next session after it. **R3:** day 7 or the next session after it.
+- **R1:** after the first win is logged. **R2:** day 3 or the next session after it. **R3:** day 7 or the next session after it. That is three reports in the first week, then none unless the owner wants more.
+- You cannot start a session yourself. So at the end of every session, tell the owner in one line when the next check-in is due and how to start it: "Next check-in around <date>. When you come back, just say `check-in`." Write the due date in the log (a `note` line).
+- When the owner opens a new chat and a check-in is due or overdue, say so in your first reply and offer it. If they say not now, do not ask again that session.
+- If the week passes with no session, that is fine. Nothing is reported on their behalf. No reminders from us.
 - Ask the questions you do not already know. Keep it under five minutes.
 
 ## 4. The report (must fit the intake)
