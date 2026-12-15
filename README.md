@@ -8,11 +8,18 @@ Your own folder that you and your assistant work from. Use any assistant: the me
 
 **Check it yourself:** ask your assistant what you finished last month. If it cannot say, that is what this folder is for.
 
+## Fastest way: let your assistant guide you
+If you use Muse, you can skip reading this page. Install Muse (free to download for adults in the US, Canada, the UK and the EU at the time of writing, December 2026; check your app store), sign in, and send it this one message:
+
+`Open https://github.com/Macking360/collective-starter and read its README. Guide me through setup one step at a time. Give me only one step, tell me exactly what to tap or type, and wait until I say done. Never ask me to paste a password or code.`
+
+Muse reads the page and guides you. It cannot make your copy for you, so it tells you which buttons to press. Once your copy is ready, it takes over: it asks about your goal, then saves your files. In our test Muse gave one step at a time and waited for "done".
+
 You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder.
 
 ## Before you start (two minutes, saves you taps later)
 
-- **Have these ready:** a free GitHub account, a Muse account, and your phone or a computer. Nothing to install.
+- **Have these ready:** a free GitHub account, a Muse account, and your phone or a computer. Nothing to install except your assistant's own app.
 - **Turn on GitHub's email privacy first (one minute).** On github.com open Settings, then **Emails**, and turn on **Keep my email addresses private** and **Block command line pushes that expose my email**. Under Settings, then **Public profile**, leave Public email on **Don't show my email address**. Why: an assistant that saves to your copy makes changes that carry your GitHub name and email. With these on, GitHub shows a private noreply address instead, so nothing personal is in your files or their history, even if you ever make your copy public. Changes saved before you turn it on keep the old address.
 - **Give Muse one repository only.** When GitHub asks which repositories it may use, choose **Only select repositories** and pick just your copy. That is what makes the approval cards safe to tap: Muse cannot touch anything else.
 - **Expect questions and cards.** Muse asks three short questions about your goal, one question about keeping a diary of what the assistants do, then saves about six files. Each save shows a card to tap **Allow**. Plan on about ten minutes the first time.
@@ -26,12 +33,13 @@ GitHub is a free website that keeps a folder of files and every change made to i
 Use your phone's web browser (or a computer), not the GitHub app. If a button below is missing on a phone, turn on **Desktop site** in the browser menu.
 
 1. Make a free account at https://github.com/signup and confirm your email.
-2. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
-3. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it. If Muse gives you no link, open its side menu, press **More**, then **Connectors**, and look for GitHub (scroll down; Gmail, Calendar and Drive are listed first).
-4. GitHub now shows a page for the Meta Muse AI app. Under **Repository access** choose **Only select repositories**, press **Select repositories**, tick your new copy and nothing else, then press the green **Save** button at the bottom of the page. Nothing changes until you press Save. The GitHub phone app has no page for this, so stay in the browser. To check or change it later, open https://github.com/settings/installations and press **Configure** next to Meta Muse AI. Muse also offers a **Select repositories** card in the chat that opens the same page.
-5. Tell Muse: `Open my repository NAME, read AGENTS.md and let's start.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
-6. **Approve each save.** When Muse wants to write to your copy it shows an approval card. Read it first (it should name only your copy), then tap **Allow**. Nothing is saved until you do. Expect about six to ten cards in your first session; that is Muse's own safety check, and it is a good thing. If Muse also asks you to type `Approved`, do that. If a write fails with "policy_denied" or "This action was not performed", you have not approved yet: ask Muse to try again and tap Allow when the card appears. If a write fails with a message about a missing branch, tell Muse: `Use branch main on every write.`
-7. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
+2. **Turn on email privacy before anything else (one minute).** On github.com open Settings, then **Emails**, and turn on **Keep my email addresses private** and **Block command line pushes that expose my email**. This stops your assistant's saves from showing your real email address.
+3. Go back to the link you were sent for this page. Press the green **Use this template** button, then **Create a new repository**. Name it, choose **Private**, and press **Create repository**. That copy is yours. Muse cannot do this step for you.
+4. Tell Muse: `Connect my GitHub.` Open the link it gives you, sign in on GitHub and allow it. If Muse gives you no link, open its side menu, press **More**, then **Connectors**, and look for GitHub (scroll down; Gmail, Calendar and Drive are listed first).
+5. GitHub now shows a page for the Meta Muse AI app. Under **Repository access** choose **Only select repositories**, press **Select repositories**, tick your new copy and nothing else, then press the green **Save** button at the bottom of the page. Nothing changes until you press Save. The GitHub phone app has no page for this, so stay in the browser. To check or change it later, open https://github.com/settings/installations and press **Configure** next to Meta Muse AI. Muse also offers a **Select repositories** card in the chat that opens the same page.
+6. Tell Muse: `Open my repository NAME, read AGENTS.md and let's start.` Put your copy's name where it says NAME. It will ask you a few yes or no questions before it writes anything.
+7. **Approve each save.** When Muse wants to write to your copy it shows an approval card. Read it first (it should name only your copy), then tap **Allow**. Nothing is saved until you do. Expect about six to ten cards in your first session; that is Muse's own safety check, and it is a good thing. If Muse also asks you to type `Approved`, do that. If a write fails with "policy_denied" or "This action was not performed", you have not approved yet: ask Muse to try again and tap Allow when the card appears. If a write fails with a message about a missing branch, tell Muse: `Use branch main on every write.`
+8. Check it worked: refresh your copy, tap the `agents` folder, then `REGISTER.md`. It should have a row for Muse. No row? Tell Muse: `Your row is missing. Save your changes to my repository and tell me any error.`
 
 Never paste a password, code or token into a chat or a file. To disconnect, open https://github.com/settings/installations, press **Configure** next to Meta Muse AI, and uninstall it (or suspend it to pause it).
 
