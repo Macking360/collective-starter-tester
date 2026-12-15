@@ -11,9 +11,9 @@ Your own folder that you and your assistant work from. Use any assistant: the me
 ## Fastest way: let your assistant guide you
 If you use Muse, you can skip reading this page. Install Muse (free to download for adults in the US, Canada, the UK and the EU at the time of writing, December 2026; check your app store), sign in, and send it this one message:
 
-`Open https://github.com/Macking360/collective-starter-tester and read its README. Guide me through setup one step at a time. Give me only one step, tell me exactly what to tap or type, and wait until I say done. Never ask me to paste a password or code.`
+`Open https://github.com/Macking360/collective-starter-tester and read its README. First ask me whether I already have a GitHub account, and skip any step I have already done. Then guide me through setup one step at a time. Give me only one step, tell me exactly what to tap or type, and wait until I say done. Never ask me to paste a password or code.`
 
-Muse reads the page and guides you. This is the tester edition: you are helping us build it, and you can stop at any time (see `tester/TESTER.md`). It cannot make your copy for you, so it tells you which buttons to press. Once your copy is ready, it takes over: it asks about your goal, then saves your files. In our test Muse gave one step at a time and waited for "done".
+Muse asks if you already have a GitHub account. If you do, it skips that step and the sign-up, and starts at email privacy. Muse reads the page and guides you. This is the tester edition: you are helping us build it, and you can stop at any time (see `tester/TESTER.md`). It cannot make your copy for you, so it tells you which buttons to press. Once your copy is ready, it takes over: it asks about your goal, then saves your files. In our test Muse gave one step at a time and waited for "done".
 
 You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder.
 
