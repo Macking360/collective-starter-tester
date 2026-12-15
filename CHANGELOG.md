@@ -1,5 +1,13 @@
 # Changes
 
+## 0.6.0 (DRAFT, not released)
+From our Muse UI baseline (2026-12-15), the Goals-tab test (S12), the scope-rule tests (S13, S13b) and the owner's steer:
+- New `agents/NATIVE-SURFACES.md`: your folder is the record. The app's own lists are views. With your yes the assistant copies new entries into the folder, and never changes the app.
+- New `SAFETY.md`: free GitHub protections, each offered once at the moment it matters, marked "we tested" or "GitHub offers this". Says plainly that Muse approval cards cannot be turned off.
+- `agents/PREFLIGHT.md`: the next-reply check now also asks whether the last reply stayed inside the written rules, and whether the assistant's limits changed (a different permission, card behaviour or screen). It says nothing if nothing changed. Limits are re-checked at the start of each new chat, when a tool behaves differently, and at the weekly review.
+- Rules 18 and 19 in `_config/rules.md`. `CONTEXT.md` points to both new files.
+- `FAQ.md` (new in 0.5.5, kept): three new answers (approval cards, staying safe, undo).
+
 ## 0.5.4 (2026-12-15)
 From a Claude Code run on the public 0.5.3 (QA S10) and a re-look at the Muse run before it:
 - Log times use the UTC offset the computer's clock reports. The example lines no longer show `-08:00`, and the 0.5.2 line that told assistants to distrust a chat's "-07:00" for Vancouver is removed: British Columbia now stays on UTC-7 all year, so that label was right and `-08:00` was wrong. In our Muse run every log line was stamped an hour early.

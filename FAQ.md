@@ -56,9 +56,15 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **I use Muse's Goals tab. Does it count?** In our tests, Muse says the Goals tab inside Muse is a separate list from your folder. Muse can see it, but other assistants and GitHub cannot, and nothing copies between them on its own. Your folder is your record: tell your assistant your goals in chat and it writes them in `my_plan/goal.md`.
 
-**Do I need Spaces, maps or the other screens in Muse?** No. The Starter works with a plain chat and your folder. The extra screens are optional.
+**Do I need Spaces, maps or the other screens in Muse?** No. If you use them, your assistant can copy new entries into your folder with your yes (see `agents/NATIVE-SURFACES.md`). The Starter works with a plain chat and your folder. The extra screens are optional.
 
 **Can more than one assistant use my folder?** Yes. Each one gets its own row in your register and its own log, so you can see who did what.
+
+**Why does Muse ask me to approve every save, and can I turn it off?** In Muse, writes are set to Ask, and the only other choice is Deny. There is no way to turn the cards off. It is the app's own safety rule. See `SAFETY.md` for how to make each approval low-stakes.
+
+**How do I keep my work safe?** Open `SAFETY.md`. Your assistant will also offer one protection at a time when it starts to matter.
+
+**How do I undo a save?** Every save is recorded. Tell your assistant "undo the last save", and check the result.
 
 ## Weekly review
 **What is the weekly review?** A short look back each week: what you planned and what got done. Your assistant helps you do it from your folder.
