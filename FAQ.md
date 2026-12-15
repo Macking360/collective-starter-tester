@@ -7,7 +7,7 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 ## Quick answers
 - **Is it free?** Yes, and it will always be free.
 - **What do I need?** A free GitHub account, an AI assistant that can read and write files, and your phone or a computer.
-- **How long?** About 15 minutes the first time. Faster after that.
+- **How long?** About ten minutes the first time, once you have a GitHub account. Faster after that.
 - **Is my stuff private?** Yes. Your copy is Private. Nothing is sent to anyone unless you say yes.
 - **Can I use my own assistant?** Yes. Muse and Claude Code are tested. You can switch any time.
 - **I am stuck.** Look in [When something goes wrong](#when-something-goes-wrong), or ask on the Issues page.
@@ -15,7 +15,7 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 ## Before you start
 **What do I need before I start?** A free GitHub account, an AI assistant that can read and write files (Muse and Claude Code are tested), and your phone or a computer. Nothing to install.
 
-**How long does it take?** About 15 minutes once, to set up. Each later session is shorter.
+**How long does it take?** About ten minutes the first time, once you have a GitHub account. If you also need to make the account and connect your assistant, allow about thirty minutes. Each later session is shorter.
 
 **Can I do it on my phone?** Yes. Use your phone's web browser for the GitHub steps, not the GitHub app.
 
@@ -34,7 +34,7 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **Why only one repository?** So the assistant cannot touch anything else. It is what makes the approval cards safe to tap.
 
-**How do I take the access away?** On github.com open Settings, then Applications, and remove it (github.com/settings/installations). You can connect again any time.
+**How do I take the access away?** On github.com open Settings, then Applications, and remove it. You can connect again any time.
 
 **Do I need to connect Drive, email or other tools?** No. Leave them disconnected for now.
 
@@ -43,20 +43,18 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **What is the diary question for?** It is your OK for a short log in your own copy of what each assistant did, so you can always see who changed what and when. It stays in your copy and nothing is sent anywhere.
 
-**Why does Muse keep showing Allow cards?** Each time it saves a file in your copy, Muse's app shows a card to tap **Allow**. That is the app's own safety check. Expect about six to ten the first time, then a line or two per session.
+**Why does Muse keep showing Allow cards?** Each time it saves a file in your copy, Muse's app shows a card to tap **Allow**. That is the app's own safety check. Muse itself says to expect about six to ten the first time. After that it is usually one or two.
 
 **What files does it save?** Your attestation, your assistant's register row and log, your goal, a short identity note and a first note. Nothing outside your copy changes.
 
-**It asked what time zone I am in. Why?** So log times use the right offset. It reads your computer's clock and trusts it. British Columbia is on UTC-7 all year.
-
-**It asked what I mean by receipts.** The word has more than one meaning, so it asks once which kind you mean.
+**It asked what time zone I am in. Why?** So log times are right. The log stamps each line with the time offset your computer's clock reports, and your time zone is saved once in `IDENTITY.md`.
 
 ## Day to day
 **What happens if I close the chat?** Nothing is lost. Your memory is the files in your folder, not the chat. In a new chat, ask your assistant to read the folder again.
 
 **Can I switch to a different assistant?** Yes. A new assistant reads the files and carries on. Add it to your register.
 
-**I use Muse's Goals tab. Does it count?** The Goals tab inside Muse is a separate list from your folder. Muse can see it, but other assistants and GitHub cannot. Your folder is your record: tell your assistant your goals in chat and it writes them in `my_plan/goal.md`.
+**I use Muse's Goals tab. Does it count?** In our tests, Muse says the Goals tab inside Muse is a separate list from your folder. Muse can see it, but other assistants and GitHub cannot, and nothing copies between them on its own. Your folder is your record: tell your assistant your goals in chat and it writes them in `my_plan/goal.md`.
 
 **Do I need Spaces, maps or the other screens in Muse?** No. The Starter works with a plain chat and your folder. The extra screens are optional.
 
@@ -77,9 +75,9 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 ## When something goes wrong
 **My assistant forgot everything.** Your memory is the files, not the chat. Ask it to read your folder (start with `CONTEXT.md`) and carry on.
 
-**The log check fails, or my assistant cannot run it.** Some assistants (Muse) cannot run the check. Run `tools/log_check.py` on a computer, or ask Claude Code or Codex to run it.
+**The log check fails, or my assistant cannot run it.** The check is a small Python script, `tools/log_check.py`. If your assistant cannot run it, run it on a computer, or ask an assistant that can run files, such as Claude Code or Codex. The check only tidies your log; nothing else depends on it.
 
-**The times in my log are wrong.** The Starter uses the UTC offset your computer's clock reports. Tell your assistant your time zone and ask it to correct the lines it wrote.
+**The times in my log are wrong.** The Starter uses the time offset your computer's clock reports. Tell your assistant your time zone and ask it to correct the lines it wrote.
 
 **A step does not match what I see on my screen.** Apps change their screens. Tell your assistant, which can help another way, and you can include it in your weekly summary so we fix the Starter.
 
