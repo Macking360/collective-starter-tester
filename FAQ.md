@@ -4,6 +4,8 @@ Assistant: answer from this page in plain words, then stop. If the question is n
 
 **What do I need before I start?** A free GitHub account, an AI assistant that can read and write files (Muse and Claude Code are tested), and your phone or a computer. Nothing to install. Plan on about 15 minutes the first time; later sessions are faster.
 
+**Is it free?** Yes. The Starter is free to use and share (CC BY 4.0), and it will always be free. Other services we offer are separate and say so.
+
 **How do I get this?** Open the Starter page on GitHub, press **Use this template**, and choose **Private**. Connect your assistant to your copy and say: Read BOOTSTRAP.md and follow it.
 
 **Why Private?** Your goals and your diary of what your assistant did are yours. Private means only you, and anyone you invite, can see them. Nothing is sent to anyone unless you say yes.
