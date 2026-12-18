@@ -1,5 +1,13 @@
 # Changes
 
+## 0.6.0-t2 (TESTER EDITION, DRAFT)
+From the owner's steer that set-up must be sequenced so the account is safe before an assistant is connected, and from vetting the FAQ:
+- `README.md`: "Set it up with Muse, in this order": make the GitHub account (Continue with Google or email), lock it with two-factor sign-in and save the recovery codes, turn on email privacy, then make your copy, then connect. A "Why this order" paragraph says who does what. We have not tested Muse opening GitHub's pages for the person.
+- Setup time: about two minutes to make your copy (the owner's estimate); no total is promised. The old "about 15 minutes" and "about ten minutes" lines are removed.
+- `SAFETY.md`: two-factor sign-in moves from "offered later, untested" to "before you connect any assistant".
+- `FAQ.md`: replaced by the vetted version (eleven stale or risky claims fixed: wrong start file, wrong way to remove access, an unmeasured time, a paid-services line, an overstated privacy line), with this edition's own answers kept (approval cards, staying safe, undo).
+- `agents/CARDS.md`: Muse step 0 starts with the two-factor step.
+
 ## 0.6.0-t1 (TESTER EDITION, DRAFT)
 0.6.0 plus a `tester/` folder: consent, three check-ins (first win, day 3, day 7), measured from the log and the owner, and a report format that fits the Collective intake. Rule 20. For invited testers only.
 

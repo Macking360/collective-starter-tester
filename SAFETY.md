@@ -6,10 +6,10 @@ Your assistant offers **one** of these at the moment it starts to matter. You ca
 
 | When | What it is | What you do | Status |
 |---|---|---|---|
+| Before you connect any assistant | A second step when you sign in, so a stolen password is not enough. Save your recovery codes yourself | GitHub, Settings, Password and authentication: turn on two-factor sign-in with an authenticator app | GitHub requires it for anyone who contributes code; we have not yet tested it on a fresh account ourselves |
 | Before the first save | Your email stays private, so saves do not publish it | GitHub, Settings, Emails: turn on **Keep my email addresses private** and **Block command line pushes that expose my email** | We tested |
 | When you make your copy | Your copy is Private | Choose **Private** when you use the template | We tested |
 | When you connect an assistant | The assistant can touch only your copy | Choose **Only select repositories** and pick just your copy | We tested |
-| Setting up, or at your first weekly review | A second step when you sign in, so a stolen password is not enough | GitHub, Settings, Password and authentication: turn on two-factor sign-in | GitHub offers this |
 | When you add a second assistant, then every few months | See and remove access you no longer use | GitHub, Settings, Applications: remove what you do not recognise | We tested that the page exists |
 | After about two weeks of history, or before a big change | A second private copy that your assistant cannot write to, so a mistake can always be recovered | Make a second private repo and copy your folder into it each month (or ask Claude Code or Codex to do it). Do not connect your assistant to the second repo | We use this on our own repos; the simple version for members is not tested yet |
 | When your history matters | Stop the main branch from being rewritten or deleted | GitHub, repo Settings, Branches: add a rule that blocks force pushes and deletion | It worked on our private repos. We have not tested it on a free account, so it may not be available to you |
