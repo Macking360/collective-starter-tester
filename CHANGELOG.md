@@ -1,5 +1,11 @@
 # Changes
 
+## 0.6.0-t4 (TESTER EDITION, DRAFT)
+Same fix as public 0.5.8, from a Muse test with two GitHub accounts:
+- The green button says **Install** the first time and **Save** later. Signing in and allowing is not enough: without that press the assistant cannot open the copy and may report "404 not found".
+- If two GitHub accounts are connected, say which one to use.
+- One repeated row removed from `CONTEXT.md`.
+
 ## 0.6.0-t3 (TESTER EDITION, DRAFT)
 Lines this edition up with public 0.5.7, which it had not picked up:
 - Rule 18 is now the public one (your saves carry your name). The folder-is-the-record and protection rules move to 19 and 20; the tester-only rule is T1, so it cannot collide with later public numbers.
