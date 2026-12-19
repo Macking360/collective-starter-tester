@@ -1,5 +1,8 @@
 # Changes
 
+## 0.6.0-t5 (TESTER EDITION, DRAFT)
+Same as public 0.5.9: if an assistant cannot save, it hands you the work as a download in the same reply, with steps to add it. Nothing counts as saved until it can be read on GitHub.
+
 ## 0.6.0-t4 (TESTER EDITION, DRAFT)
 Same fix as public 0.5.8, from a Muse test with two GitHub accounts:
 - The green button says **Install** the first time and **Save** later. Signing in and allowing is not enough: without that press the assistant cannot open the copy and may report "404 not found".
