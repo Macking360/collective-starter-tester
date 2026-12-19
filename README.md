@@ -4,6 +4,8 @@
 
 Bring your own AI. Keep your own memory.
 
+How this workspace works: [ICM.md](ICM.md) · Questions: [FAQ.md](FAQ.md)
+
 Your own folder that you and your assistant work from. Use any assistant: the memory lives in your files, not in their app. It remembers your goal and what got done, so a closed chat loses nothing and you can switch assistants without starting over.
 
 **Check it yourself:** ask your assistant what you finished last month. If it cannot say, that is what this folder is for.
@@ -17,12 +19,24 @@ Muse asks if you already have a GitHub account. If you do, it skips that step an
 
 You start with two things: one useful result today, and a short look back each week. Say what you want and your assistant opens the right folder.
 
+## At a glance
+
+- **What it is:** a free GitHub template. A folder where your goal, plan, weekly check-in and a log of what your assistants did live as plain files you own.
+- **Who it is for:** anyone who uses an AI assistant and is tired of re-explaining their goal. No coding.
+- **Who it is not for:** anyone who cannot make a free GitHub account, or who wants a one-tap app.
+- **Cost:** free, always. CC BY 4.0.
+- **Works with:** Muse on a phone, Claude Code, Codex and Grok, all tried by our team (what each can and cannot do: `agents/CARDS.md`). Other assistants that can open one repository may work; we have not tested them.
+- **Who sees your files:** you, and the assistants you connect to your own private copy. Nothing goes to 360 unless you say yes to the optional weekly summary.
+- **Setup:** about two minutes to make your copy once you have a GitHub account (our estimate); a few minutes for the account itself; then your first session, with several approval taps. That last part is the weakest.
+- **How far it has been tested:** by our own team only. Nobody outside it has followed the setup yet (see Honest status below).
+
 ## Before you start (two minutes, saves you taps later)
 
-- **Have these ready:** a free GitHub account, a Muse account, and your phone or a computer. Nothing to install except your assistant's own app.
-- **Do the steps in order:** account, lock it, email privacy, your copy, then connect Muse. Each step limits what the next one can expose (see "Set it up with Muse" below).
+- **Have these ready:** a free GitHub account, a Muse account, and your phone or a computer. Nothing to install.
+- **Do the steps in order:** account, lock it, email privacy, your copy, then connect your assistant. Each step limits what the next one can expose (see "Set it up with Muse" below).
 - **Turn on GitHub's email privacy first (one minute).** On github.com open Settings, then **Emails**, and turn on **Keep my email addresses private** and **Block command line pushes that expose my email**. Under Settings, then **Public profile**, leave Public email on **Don't show my email address**. Why: an assistant that saves to your copy makes changes that carry your GitHub name and email. With these on, GitHub shows a private noreply address instead, so nothing personal is in your files or their history, even if you ever make your copy public. Changes saved before you turn it on keep the old address.
 - **Give Muse one repository only.** When GitHub asks which repositories it may use, choose **Only select repositories** and pick just your copy. That is what makes the approval cards safe to tap: Muse cannot touch anything else.
+- **After you connect any assistant, check what it can reach.** Open https://github.com/settings/installations, press **Configure** next to it, and look under **Repository access**: it should list only your copy. Some assistants (Grok) need a second step inside their own settings; installing the app on GitHub does not connect them. Their saves appear under your own name on GitHub, so the log in your copy, not the commit author, shows which assistant did what.
 - **Expect questions and cards.** Muse asks three short questions about your goal, one question about keeping a diary of what the assistants do, then saves about six files. Each save shows a card to tap **Allow**. Expect several approval taps in the first session.
 - **After the first session it is faster:** each later session saves a log line or two.
 - **Other plugins and connectors are not needed.** Leave Drive, email and anything else disconnected for now; you can add them later.

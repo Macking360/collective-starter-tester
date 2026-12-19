@@ -1,5 +1,10 @@
 # Changes
 
+## 0.6.0-t3 (TESTER EDITION, DRAFT)
+Lines this edition up with public 0.5.7, which it had not picked up:
+- Rule 18 is now the public one (your saves carry your name). The folder-is-the-record and protection rules move to 19 and 20; the tester-only rule is T1, so it cannot collide with later public numbers.
+- `ICM.md`, the At a glance block, the Grok connect steps and the check-what-it-can-reach step come across from 0.5.5 to 0.5.7.
+
 ## 0.6.0-t2 (TESTER EDITION, DRAFT)
 From the owner's steer that set-up must be sequenced so the account is safe before an assistant is connected, and from vetting the FAQ:
 - `README.md`: "Set it up with Muse, in this order": make the GitHub account (Continue with Google or email), lock it with two-factor sign-in and save the recovery codes, turn on email privacy, then make your copy, then connect. A "Why this order" paragraph says who does what. We have not tested Muse opening GitHub's pages for the person.
@@ -16,8 +21,25 @@ From our Muse UI baseline (2026-12-15), the Goals-tab test (S12), the scope-rule
 - New `agents/NATIVE-SURFACES.md`: your folder is the record. The app's own lists are views. With your yes the assistant copies new entries into the folder, and never changes the app.
 - New `SAFETY.md`: free GitHub protections, each offered once at the moment it matters, marked "we tested" or "GitHub offers this". Says plainly that Muse approval cards cannot be turned off.
 - `agents/PREFLIGHT.md`: the next-reply check now also asks whether the last reply stayed inside the written rules, and whether the assistant's limits changed (a different permission, card behaviour or screen). It says nothing if nothing changed. Limits are re-checked at the start of each new chat, when a tool behaves differently, and at the weekly review.
-- Rules 18 and 19 in `_config/rules.md`. `CONTEXT.md` points to both new files.
+- Rules 19 and 20 in `_config/rules.md`. `CONTEXT.md` points to both new files.
 - `FAQ.md` (new in 0.5.5, kept): three new answers (approval cards, staying safe, undo).
+
+## 0.5.7 (2026-12-18)
+From the owner's steer: set-up has to be sequenced so the account is safe before an assistant is connected.
+- `README.md`, "Set it up with Muse, in this order": make the GitHub account (Continue with Google or email, confirm the email), lock it with two-factor sign-in and save the recovery codes, turn on email privacy, then make your copy, then connect. Nine steps instead of seven. A "Why this order" paragraph says who does what: the person signs in, does the second step and taps every Allow; the assistant guides and never needs a password or a code. It says plainly that we have not tested Muse opening GitHub's pages for the person.
+- Setup time is quoted one way everywhere and split: about two minutes to make your copy (the owner's estimate), a few minutes for the account, then the first session. No total is promised.
+- `FAQ.md` (new): vetted answers, including signing in with Google, why to lock the account first, how to check and remove an assistant's access, and whose name shows on saves. Linked from the README and `CONTEXT.md`.
+- `agents/CARDS.md`: Muse step 0 now starts with the two-factor step.
+
+## 0.5.6 (2026-12-17)
+From a Grok run on one repository (QA, 17 December 2026) and a look at how an assistant describes this repo to a stranger:
+- `README.md`: an "At a glance" block near the top (what it is, who it is for and not for, cost, what it works with, who sees your files, setup time, how far it has been tested) so a person or an assistant can state the facts in a few lines. The weak spot (the setup taps) is named, not hidden. New bullet in "Before you start": after connecting any assistant, check what it can reach, and expect saves under your own name.
+- `agents/CARDS.md`: the Grok row now says what was tested (reads and writes on one repository; a repository that was not installed was not reachable; writes only when asked; commits carry the owner's name and are unsigned; it did not register itself until asked), and there is a "Connecting Grok" section. Installing the Grok app on GitHub does not connect it: Grok has its own Connect step. Grok's GitHub app asks GitHub for wide permissions that cannot be narrowed, so one repository only matters.
+- New rule 18 in `_config/rules.md`, and a line in `START.md` and `BOOTSTRAP.md`: a connector's saves are recorded under the owner's name, so start each commit message with `log: <your ID>:` and register yourself in `agents/REGISTER.md` before your first log line, even if you are asked for just one line.
+
+## 0.5.5 (2026-12-17)
+- New `ICM.md` at the root: one page on how the workspace works (router, numbered stage folders with contracts, rules, log, register, weekly review) and how to use it with any assistant, with credit to the method's authors (Jake Van Clief and David McDermott) and a not-affiliated note. Written by Muse, filed by Claude Code because Muse's GitHub connector could not reach this repository (403).
+- `README.md` links it near the top.
 
 ## 0.5.4 (2026-12-15)
 From a Claude Code run on the public 0.5.3 (QA S10) and a re-look at the Muse run before it:

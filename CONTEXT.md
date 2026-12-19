@@ -7,6 +7,7 @@ Read `IDENTITY.md`, then this, then only the folder you are working in.
 | Nothing is set up yet: `my_plan/goal.md` does not exist | Start with `01_first-win/`: one useful result today. |
 | The owner asks for a review but nothing is set up | Do `01_first-win/` first, then a short day-zero review (what was planned, what got done) in `02_weekly-review/`. |
 | A week has passed, or the owner asks how it is going | `02_weekly-review/CONTEXT.md` |
+| The owner asks how something works, or about connecting a tool | `FAQ.md` |
 | Otherwise | the next action in whichever of those goal files exists |
 | The owner asks how something works, or about connecting a tool | `FAQ.md` |
 | The owner uses the app's own goals, notes or spaces screens | `agents/NATIVE-SURFACES.md` |
